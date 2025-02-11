@@ -1,5 +1,3 @@
-Sure! Here’s a baseline **Wiki Home Page** for your **SUN-DIC** GitHub project. You can copy-paste this into your **Wiki Home Page** and modify it as needed.  
-
 ---
 
 # **SUN-DIC Wiki**  
