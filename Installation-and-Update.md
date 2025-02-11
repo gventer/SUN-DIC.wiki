@@ -1,6 +1,4 @@
 ---
-
-## **Installation**  
 Follow the steps below to install **SUN-DIC** on your system:  
 
 ### **Requirements**  
